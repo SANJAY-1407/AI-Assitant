@@ -1,4 +1,4 @@
-# ALEX - AI Personal Life Control System
+﻿# ALEX - AI Personal Life Control System
 
 ALEX is a planned cross-platform personal life-control application. The target
 architecture uses a Kivy frontend, FastAPI backend, local SQLite database, and a
@@ -30,41 +30,41 @@ FastAPI backend is planned to wrap the same core services for API access.
 
 ```text
 D:\Alexa\
-├── main.py
-├── pyproject.toml
-├── README.md
-├── .gitignore
-├── .env.example
-├── requirements-lock.txt
-├── alex\
-│   ├── __init__.py
-│   ├── config\
-│   │   ├── __init__.py
-│   │   └── settings.py
-│   ├── core\
-│   │   ├── __init__.py
-│   │   └── exceptions.py
-│   ├── database\
-│   │   ├── __init__.py
-│   │   ├── connection.py
-│   │   └── models.py
-│   ├── backend\
-│   │   ├── __init__.py
-│   │   ├── app.py
-│   │   └── routes\
-│   │       └── __init__.py
-│   ├── ui\
-│   │   ├── __init__.py
-│   │   ├── app.py
-│   │   └── screens\
-│   │       └── __init__.py
-│   ├── services\
-│   │   └── __init__.py
-│   └── integrations\
-│       ├── __init__.py
-│       └── ai_client.py
-└── tests\
-    └── __init__.py
+â”œâ”€â”€ main.py
+â”œâ”€â”€ pyproject.toml
+â”œâ”€â”€ README.md
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ .env.example
+â”œâ”€â”€ requirements-lock.txt
+â”œâ”€â”€ alex\
+â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”œâ”€â”€ config\
+â”‚   â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”‚   â””â”€â”€ settings.py
+â”‚   â”œâ”€â”€ core\
+â”‚   â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”‚   â””â”€â”€ exceptions.py
+â”‚   â”œâ”€â”€ database\
+â”‚   â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”‚   â”œâ”€â”€ connection.py
+â”‚   â”‚   â””â”€â”€ models.py
+â”‚   â”œâ”€â”€ backend\
+â”‚   â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”‚   â”œâ”€â”€ app.py
+â”‚   â”‚   â””â”€â”€ routes\
+â”‚   â”‚       â””â”€â”€ __init__.py
+â”‚   â”œâ”€â”€ ui\
+â”‚   â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”‚   â”œâ”€â”€ app.py
+â”‚   â”‚   â””â”€â”€ screens\
+â”‚   â”‚       â””â”€â”€ __init__.py
+â”‚   â”œâ”€â”€ services\
+â”‚   â”‚   â””â”€â”€ __init__.py
+â”‚   â””â”€â”€ integrations\
+â”‚       â”œâ”€â”€ __init__.py
+â”‚       â””â”€â”€ ai_client.py
+â””â”€â”€ tests\
+    â””â”€â”€ __init__.py
 ```
 
 ## Python Environment
@@ -147,3 +147,4 @@ only.
 - No cloud AI requests implemented.
 - No reminders, voice input/output, authentication, notifications, or startup workflow implemented.
 - No Windows EXE or Android APK has been generated.
+# AI-Assitant
